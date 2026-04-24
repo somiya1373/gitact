@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint": "eslint .",
     "test": "echo Error: no test specified",
     "build": "echo build sccesss"
   },
